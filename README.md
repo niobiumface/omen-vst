@@ -2,6 +2,8 @@
 
 Transition FX generator instrument with an upright coffin in a storm as its interface: tempo-synced risers, downlifters, impacts, reverse swells, sirens and endless Shepard risers – synthesised, not sampled. Host lock places the event on the grid and lands the slam exactly on the drop, with an optional gap of silence before it. Drag the result straight into your DAW as a WAV. 18 factory presets from INIT RISER to TELEPHONE OMEN.
 
+<img src="docs/screenshot.png" alt="Omen plugin window" width="720">
+
 Free VST3 instrument for Windows by [n-f.pro](https://n-f.pro/tools/omen/). Requirements: Windows 10/11 x64; 64-bit DAW with VST3 instrument support or the Standalone x64 executable (FIRE and a click on the coffin trigger without MIDI); Built with C++20 & JUCE.
 
 ## Download
